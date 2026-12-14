@@ -28,7 +28,7 @@ BRFSS_SPEC: dict[str, dict] = {
 def widget_spec(name: str, stats: dict) -> dict:
     base = BRFSS_SPEC.get(name, {})
     uniq = stats.get("unique", [])
-    is_binary = (stats.get("n_unique") == 2and all(u in (0.0, 1.0) for u in uniq))
+    is_binary = (stats.get("n_unique") == 2 and all(u in (0.0, 1.0) for u in uniq))
     if is_binary:
         labels = (base.get("labels")
                   if base.get("type") == "binary" else ["0", "1"])

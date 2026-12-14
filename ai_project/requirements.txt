@@ -1,8 +1,0 @@
-# Core pipeline
-pandas>=2.0
-numpy>=1.24
-scikit-learn>=1.3
-xgboost>=2.0
-
-# GUI
-streamlit>=1.36

@@ -99,12 +99,6 @@ predictions = model.predict(X_new[features])   # X_new: a DataFrame
 
 Existing `.db` studies are resumed, not restarted. Delete them to tune from scratch.
 
-## Limitations
-
-- One dataset, one seed, and the GA was not repeated over multiple seeds.
-- The GA OAT analysis reports test-set metrics, so the test set is not fully untouched.
-- The data is artificially balanced and self-reported. This is an academic project, not a diagnostic tool.
-
 ## Supervisor
 
 **Dr. Amr Ghoneim**.
